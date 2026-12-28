@@ -113,10 +113,10 @@ BEGIN
     --sales_details
 
     SET @Start_Time = GETDATE();
-    PRINT '>>Truncating Table Silver.crm_sales_details';
+    PRINT '>>Truncating Table Silver.crm_Sales_Details';
     TRUNCATE TABLE Silver.crm_sales_details;
-    PRINT '>>Inserting Data Into:Silver.crm_sales_details'
-    INSERT INTO [DataWarehouse].[Silver].[crm_sales_details]
+    PRINT '>>Inserting Data Into:Silver.crm_Sales_Details'
+    INSERT INTO [DataWarehouse].[Silver].[crm_Sales_Details]
            ([sls_ord_num]
           ,[sls_prd_key]
           ,[sls_cust_id]
@@ -155,14 +155,15 @@ BEGIN
     SET @End_Time = GETDATE();
     PRINT'>> Time taken: ' + CAST(DATEDIFF(SECOND, @Start_Time,@End_Time) AS NVARCHAR) + ' seconds';
 	PRINT'>> ---------------';
-      --cust_az12
+
+      -- CUST_AZ12
 
 
      SET @Start_Time = GETDATE();
-     PRINT '>>Truncating Table Silver.erp_cust_az12';
+     PRINT '>>Truncating Table Silver.erp_CUST_AZ12';
      TRUNCATE TABLE Silver.erp_cust_az12;
-     PRINT '>>Inserting Data Into:Silver.erp_cust_az12'
-     INSERT INTO Silver.erp_cust_az12(
+     PRINT '>>Inserting Data Into:Silver.erp_CUST_AZ12'
+     INSERT INTO Silver.erp_CUST_AZ12(
      CID,
      BDATE,
      GEN
@@ -189,12 +190,12 @@ BEGIN
     PRINT'----------------------------------------------------'
 
 
-    --loc_a101
+    -- LOC_A101
 
     SET @Start_Time = GETDATE();
-    PRINT '>>Truncating Table Silver.erp_loc_a101';
-    TRUNCATE TABLE Silver.erp_loc_a101;
-    PRINT '>>Inserting Data Into:Silver.erp_loc_a101'
+    PRINT '>>Truncating Table Silver.erp_LOC_A101';
+    TRUNCATE TABLE Silver.erp_LOC_A1011;
+    PRINT '>>Inserting Data Into:Silver.erp_LOC_A101'
     INSERT INTO [Silver].[erp_loc_a101] (
     CID,cntry)
     SELECT REPLACE(CID,'-','')CID, -- Romved the - that would have made joining difficult
@@ -208,11 +209,12 @@ BEGIN
     PRINT'>> Time taken: ' + CAST(DATEDIFF(SECOND, @Start_Time,@End_Time) AS NVARCHAR) + ' seconds';
 	PRINT'>> ---------------';
 
-    --px_cat_g1v2
+    -- PX_CAT_G1V2
+
     SET @Start_Time = GETDATE();
-    PRINT '>>Truncating Table Silver.erp_px_cat_g1v2';
-    TRUNCATE TABLE Silver.erp_px_cat_g1v2;
-    PRINT '>>Inserting Data Into:Silver.erp_px_cat_g1v2'
+    PRINT '>>Truncating Table Silver.erp_PX_CAT_G1V2';
+    TRUNCATE TABLE Silver.erp_PX_CAT_G1V2;
+    PRINT '>>Inserting Data Into:Silver.erp_PX_CAT_G1V2'
     INSERT INTO Silver.erp_px_cat_g1v2 (
             [ID]
           ,[CAT]
