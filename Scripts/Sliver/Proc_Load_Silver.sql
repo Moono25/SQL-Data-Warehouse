@@ -114,7 +114,7 @@ BEGIN
 
     SET @Start_Time = GETDATE();
     PRINT '>>Truncating Table Silver.crm_Sales_Details';
-    TRUNCATE TABLE Silver.crm_sales_details;
+    TRUNCATE TABLE Silver.crm_Sales_Details;
     PRINT '>>Inserting Data Into:Silver.crm_Sales_Details'
     INSERT INTO [DataWarehouse].[Silver].[crm_Sales_Details]
            ([sls_ord_num]
@@ -215,7 +215,7 @@ BEGIN
     PRINT '>>Truncating Table Silver.erp_PX_CAT_G1V2';
     TRUNCATE TABLE Silver.erp_PX_CAT_G1V2;
     PRINT '>>Inserting Data Into:Silver.erp_PX_CAT_G1V2'
-    INSERT INTO Silver.erp_px_cat_g1v2 (
+    INSERT INTO Silver.erp_PX_CAT_G1V2 (
             [ID]
           ,[CAT]
           ,[SUBCAT]
