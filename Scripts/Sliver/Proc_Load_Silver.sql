@@ -70,7 +70,7 @@ BEGIN
     PRINT'>> Time taken: ' + CAST(DATEDIFF(SECOND, @Start_Time,@End_Time) AS NVARCHAR) + ' seconds';
 	PRINT'>> ---------------';
 
-    --prd_info
+    -- prd_info
 
     SET @Start_Time = GETDATE();
     PRINT '>>Truncating Table Silver.crm_prd_info';
@@ -110,7 +110,7 @@ BEGIN
     PRINT'>> Time taken: ' + CAST(DATEDIFF(SECOND, @Start_Time,@End_Time) AS NVARCHAR) + ' seconds';
 	PRINT'>> ---------------';
 
-    --sales_details
+    -- Sales_Details
 
     SET @Start_Time = GETDATE();
     PRINT '>>Truncating Table Silver.crm_Sales_Details';
