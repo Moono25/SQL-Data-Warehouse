@@ -19,7 +19,7 @@ CREATE TABLE Bronze.crm_cust_info(
 	cst_Create_Date DATE
 );
 
-/*Theollowing SQL code creates a table named `crm_sls_info` in the `Bronze` schema of the `DataWarehouse` database.
+/*The following SQL code creates a table named `crm_Sales_Detail` in the `Bronze` schema of the `DataWarehouse` database.
 This table is designed to store sales information, 
 including order number, product key, customer ID, order date, ship date, due date, sales amount, quantity, and price.*/
 IF OBJECT_ID ('Bronze.crm_Sales_Details', 'U') IS NOT NULL
