@@ -17,7 +17,7 @@ Usage Example:
     EXEC Silver.load_silver;
 ===============================================================================
 */
-
+EXEC Silver.load_silver;
 GO
 CREATE OR ALTER PROCEDURE silver.load_sliver AS
 BEGIN
